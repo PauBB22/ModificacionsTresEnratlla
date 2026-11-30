@@ -2,7 +2,7 @@ package TresRatlla;
 
 import java.util.Random;
 import java.util.Scanner;
-
+//Millores;M3,M6,M7
 public class Modificacions {
         public enum VALOR {BUIDA, CERCLE, CREU};
         public static VALOR[][] tauler;
